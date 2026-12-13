@@ -1,0 +1,5 @@
+método,n,accuracy,P(hate),R(hate),F1(hate),macro-F1
+baseline_preds,1134,0.728,0.562,0.631,0.595,0.695
+llm_llama3.1_8b_few_v2,1134,0.694,0.512,0.654,0.574,0.668
+llm_llama3.1_8b_zero_v1,1134,0.687,0.714,0.014,0.027,0.42
+llm_llama3.1_8b_zero_v2,1134,0.683,0.498,0.419,0.455,0.616
